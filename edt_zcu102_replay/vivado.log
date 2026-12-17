@@ -23,3 +23,9 @@ INFO: [Common 17-3922] A valid Vivado Design Suite ENTERPRISE license has been d
 # Available Virtual  : 54124 MB
 #-----------------------------------------------------------
 start_gui
+create_project edt_zcu102_replay . -part xczu9eg-ffvb1156-2-e
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/Xilinx/2026.1/data/ip'.
+create_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:10 . Memory (MB): peak = 10504.680 ; gain = 331.758 ; free physical = 12109 ; free virtual = 50322
+set_property board_part xilinx.com:zcu102:part0:3.4 [current_project]

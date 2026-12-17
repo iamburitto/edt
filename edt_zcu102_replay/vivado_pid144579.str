@@ -111,3 +111,138 @@ Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 // HMemoryUtils.trashcanNow. Engine heap size: 2,085 MB. GUI used memory: 62 MB. Current time: 12/16/26, 6:31:05 PM PST
 // HMemoryUtils.trashcanNow. Engine heap size: 2,085 MB. GUI used memory: 62 MB. Current time: 12/16/26, 6:31:46 PM PST
 // HMemoryUtils.trashcanNow. Engine heap size: 2,085 MB. GUI used memory: 62 MB. Current time: 12/16/26, 6:32:26 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,085 MB. GUI used memory: 62 MB. Current time: 12/16/26, 6:33:06 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,085 MB. GUI used memory: 62 MB. Current time: 12/16/26, 6:33:46 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,085 MB. GUI used memory: 62 MB. Current time: 12/16/26, 6:34:26 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,085 MB. GUI used memory: 62 MB. Current time: 12/16/26, 6:35:06 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,085 MB. GUI used memory: 62 MB. Current time: 12/16/26, 6:35:46 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,085 MB. GUI used memory: 62 MB. Current time: 12/16/26, 6:36:26 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,085 MB. GUI used memory: 62 MB. Current time: 12/16/26, 6:37:06 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,085 MB. GUI used memory: 62 MB. Current time: 12/16/26, 6:37:46 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,085 MB. GUI used memory: 62 MB. Current time: 12/16/26, 6:38:26 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,085 MB. GUI used memory: 62 MB. Current time: 12/16/26, 6:39:06 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,085 MB. GUI used memory: 62 MB. Current time: 12/16/26, 6:39:46 PM PST
+selectButton(PAResourceTtoZ.UpgradedSyntheticaGettingStartedView_CREATE_NEW_PROJECT, "New Project"); // a (PAResourceTtoZ.UpgradedSyntheticaGettingStartedView_CREATE_NEW_PROJECT)
+// Run Command: PAResourceCommand.PACommandNames_NEW_PROJECT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,139 MB. GUI used memory: 63 MB. Current time: 12/16/26, 6:40:07 PM PST
+setText(PAResourceOtoP.ProjectNameChooser_PROJECT_NAME, "project_1"); // ad (PAResourceOtoP.ProjectNameChooser_PROJECT_NAME)
+// Elapsed time: 12 seconds
+setText(PAResourceOtoP.ProjectNameChooser_CHOOSE_PROJECT_LOCATION, "/home/britt/edt/edt_zcu102_replay"); // ac (PAResourceOtoP.ProjectNameChooser_CHOOSE_PROJECT_LOCATION)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,140 MB. GUI used memory: 63 MB. Current time: 12/16/26, 6:40:26 PM PST
+setText(PAResourceOtoP.ProjectNameChooser_PROJECT_NAME, "edt_zcu102_replay"); // ad (PAResourceOtoP.ProjectNameChooser_PROJECT_NAME)
+setText(PAResourceOtoP.ProjectNameChooser_PROJECT_NAME, "edt_zcu102_replay"); // ad (PAResourceOtoP.ProjectNameChooser_PROJECT_NAME)
+// Elapsed time: 26 seconds
+selectCheckBox(PAResourceOtoP.ProjectNameChooser_CREATE_PROJECT_SUBDIRECTORY, "Create project subdirectory", false); // f (PAResourceOtoP.ProjectNameChooser_CREATE_PROJECT_SUBDIRECTORY): FALSE
+selectCheckBox(PAResourceOtoP.ProjectNameChooser_CREATE_PROJECT_SUBDIRECTORY, "Create project subdirectory", true); // f (PAResourceOtoP.ProjectNameChooser_CREATE_PROJECT_SUBDIRECTORY): TRUE
+selectCheckBox(PAResourceOtoP.ProjectNameChooser_CREATE_PROJECT_SUBDIRECTORY, "Create project subdirectory", false); // f (PAResourceOtoP.ProjectNameChooser_CREATE_PROJECT_SUBDIRECTORY): FALSE
+// HMemoryUtils.trashcanNow. Engine heap size: 2,140 MB. GUI used memory: 63 MB. Current time: 12/16/26, 6:41:06 PM PST
+selectButton("NEXT", "Next", "New Project"); // JButton (NEXT)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,140 MB. GUI used memory: 63 MB. Current time: 12/16/26, 6:41:46 PM PST
+// [GUI Memory]: 74 MB (+75504kb) [00:15:39]
+// [Engine Memory]: 2,143 MB (+2095307kb) [00:15:39]
+// [GUI Memory]: 79 MB (+1445kb) [00:15:39]
+// Elapsed time: 56 seconds
+selectButton("NEXT", "Next", "New Project"); // JButton (NEXT)
+// Elapsed time: 10 seconds
+selectTab(PAResourceOtoP.PartChooser_TABBED_PANE, PAResourceOtoP.PartChooser_BOARD_CHOOSER, "Boards", 1); // k (PAResourceOtoP.PartChooser_TABBED_PANE)
+setText("PAResourceAtoD.BoardChooser_BOARD_TABLE_SEARCH_FIELD", "zcu102"); // OverlayTextField (PAResourceAtoD.BoardChooser_BOARD_TABLE_SEARCH_FIELD)
+selectTreeTable(PAResourceAtoD.BoardChooser_BOARD_TABLE, "Zynq UltraScale+ ZCU102 Evaluation Board ; Zynq UltraScale+ ZCU102 Evaluation Board ; Zynq UltraScale+ ZCU102 Evaluation Board ; xilinx.com ; 3.4 ; Zynq UltraScale+ ZCU102 Evaluation Board ; 1156 ; 1.1 ; 328 ; 274080 ; 548160 ; 912 ; 0 ; 2520 ; 13845 ; 24 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 24 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 4 ;  ; 0 ;  ;  ; 0 ;  ;  ;  ;  ; 0 ; 100 ; 100 ; E ; 0.825 ; 0.850 ; 0.876 ; 0", 0, "Zynq UltraScale+ ZCU102 Evaluation Board", 0, false); // n (PAResourceAtoD.BoardChooser_BOARD_TABLE)
+selectTableHyperlink(PAResourceAtoD.BoardChooser_BOARD_TABLE, PAResourceTtoZ.XHubBoardTable_BOARD_NAME_LINE_1, "Zynq UltraScale+ ZCU102 Evaluation Board"); // k (PAResourceTtoZ.XHubBoardTable_BOARD_NAME_LINE_1)
+openHTML ("www.xilinx.com/zcu102"); // n (PAResourceAtoD.BoardChooser_BOARD_TABLE)
+// HOptionPane Error: 'Failed to Open default Web Browser.Use "Copy Link" option to copy the link and open it manually (Open Browser)'
+selectButton((HResource) null, "Cancel", "Open Browser"); // JButton
+// HMemoryUtils.trashcanNow. Engine heap size: 2,144 MB. GUI used memory: 66 MB. Current time: 12/16/26, 6:42:26 PM PST
+selectButton("NEXT", "Next", "New Project"); // JButton (NEXT)
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: FLOW_ADDED
+// Tcl Message: create_project edt_zcu102_replay . -part xczu9eg-ffvb1156-2-e 
+// HMemoryUtils.trashcanNow. Engine heap size: 2,168 MB. GUI used memory: 66 MB. Current time: 12/16/26, 6:43:06 PM PST
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_ADD
+// TclEventType: RUN_CURRENT
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_NEW
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified 
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 116 MB (+34083kb) [00:16:48]
+// [Engine Memory]: 2,442 MB (+201765kb) [00:16:48]
+// WARNING: HEventQueue.dispatchEvent() is taking  2172 ms.
+// Tcl Message: INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/Xilinx/2026.1/data/ip'. 
+// TclEventType: FILE_SET_OPTIONS_CHANGE
+// Tcl Message: create_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:10 . Memory (MB): peak = 10504.680 ; gain = 331.758 ; free physical = 12109 ; free virtual = 50322 
+// TclEventType: BOARD_MODIFIED
+// Tcl Message: set_property board_part xilinx.com:zcu102:part0:3.4 [current_project] 
+// [GUI Memory]: 148 MB (+27714kb) [00:16:50]
+// Elapsed time: 45 seconds
+selectButton("FINISH", "Finish", "New Project"); // JButton (FINISH)
+// 'g' command handler elapsed time: 188 seconds
+dismissDialog("Create Project"); // bk (Create Project Progress)
+dismissDialog("New Project"); // f (dialog0)
+// TclEventType: DG_GRAPH_GENERATED
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:43:47 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:44:27 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:45:07 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:45:47 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:46:27 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:47:07 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:47:47 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:48:27 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:49:07 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:49:47 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:50:27 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:51:07 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:51:47 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:52:27 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:53:08 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:53:48 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:54:28 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:55:08 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:55:48 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:56:28 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:57:08 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:57:48 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:58:28 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:59:08 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 6:59:48 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:00:28 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:01:08 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:01:48 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:02:28 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:03:08 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:03:48 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:04:28 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:05:09 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:05:49 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:06:29 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:07:09 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:07:49 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:08:29 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:09:09 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:09:49 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:10:29 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:11:09 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:11:49 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:12:29 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:13:09 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:13:49 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:14:29 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:15:09 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:15:49 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:16:29 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:17:09 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:17:50 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:18:30 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:19:10 PM PST
+// HMemoryUtils.trashcanNow. Engine heap size: 2,486 MB. GUI used memory: 73 MB. Current time: 12/16/26, 7:19:50 PM PST
