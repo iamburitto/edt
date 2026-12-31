@@ -28,7 +28,7 @@ Every milestone must include hands-on debugging across all layers:
 - [ ] Connect the physical ESD mat/wrist-strap ground wire on the home lab bench before handling the ZCU102 and XM105.
 - [ ] Write up the Markdown installation guide for the WSL2 + 16 GB RAM/swap Vivado setup.
 - [ ] Finish the baseline PetaLinux embedded tutorial
-- [ ] Finish the Rustrover 100 exercises tutorial (just hit threading)
+- [ ] Finish the Rustrover 100 exercises tutorial (80% done, just hit threading)
 
 ### Step 1: Programmable Logic (FPGA)
 
@@ -42,7 +42,7 @@ Every milestone must include hands-on debugging across all layers:
 - [ ] **Stage 2b (FPGA Register `mmap()`):** Map AXI-Lite control/status registers directly into user space (first via `/dev/mem` for rapid bring-up, then cleanly via `UIO` / custom driver `mmap()` with `pgprot_noncached` attributes, matching the NI sbRIO register workflow).
 - [ ] **Stage 2c (Existing DMA Driver):** Validate end-to-end DDR4 streaming into user space using AMD's existing **`dma-proxy` / `udmabuf`** driver against known-good PL hardware.
 - [ ] **Stage 2d (Custom Kernel Driver):** Write a **custom out-of-tree Linux kernel platform/character driver** (Device Tree binding, `dma_alloc_coherent`, `request_irq` for DMA completion interrupts, and custom `mmap()` / `ioctl()` to user space).
-- [ ] **Stage 2e (Deterministic RT Execution):** Configure `isolcpus` / `nohz_full` core pinning, `SCHED_FIFO` priorities, `mlockall`, lock-free ring buffers / real-time queues, and verify bounded latency with `cyclictest`.
+- [ ] **Stage 2e (Deterministic RT Execution):** Configure `isolcpus` / `nohz_full` core pinning, `SCHED_FIFO` priorities, `mlockall`, lock-free ring buffers / real-time queues, and verify bounded latency with `cyclictest`. (Real-time Linux)
 
 ### Step 3: Cortex-R5 RPU (Bare-Metal Rust)
 
